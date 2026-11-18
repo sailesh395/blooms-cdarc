@@ -331,13 +331,14 @@ p { margin: 0 0 1rem; }
   border: 1px solid var(--line);
   padding: 8px 18px;
   border-radius: 30px;
-  color: var(--ink);
+  color: var(--ink) !important;
   font-weight: 600;
   box-shadow: 0 4px 14px rgba(21, 51, 46, 0.08);
 }
-.hero-trust-light b {
-  color: var(--brand-dark);
-  font-weight: 800;
+.hero-trust-light b,
+.hero-trust-light strong {
+  color: var(--brand-dark) !important;
+  font-weight: 800 !important;
 }
 
 /* ---------- cards / grids ---------- */
